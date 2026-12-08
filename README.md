@@ -8,8 +8,6 @@ Rule of Meme is a game project. Visit the official website for current informati
 - [X](https://x.com/RuleofMeme)
 - [Telegram](https://t.me/romeme_chat)
 
-## Project documents
+## Change history
 
-- [Technology overview](TECH_STACK.md)
-- [Open-source notes](OPEN_SOURCE.md)
-- [Change history](CHANGELOG.md)
+- [Documentation changes](CHANGELOG.md)
