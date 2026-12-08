@@ -12,6 +12,7 @@ This file records changes to the public documentation. It is separate from appli
 - Kept the profile README to a brief project description and official links.
 - Removed the duplicated Korean section and unverified usage-flow and roadmap copy.
 - Deferred separate technology and open-source notes from the current file list for later, evidence-based updates.
+- Limited the repository to reviewed Markdown documents and its ignore-rule file.
 - Documentation only; no application feature or release changed.
 
 Future entries will describe only changes supported by project evidence.
