@@ -1,12 +1,16 @@
 # Change history
 
-This file tracks changes to the public guides in this repository. It is separate from the Rule of Meme application release history.
+This file records changes to the public documentation. It is separate from application release history.
 
-## 2026-12-06 — Initial public documentation
+## 2026-12-06 — Initial documentation set
 
-- Added a short project introduction and player-facing getting-started guide.
-- Summarized the high-level technology stack and selected upstream dependencies.
-- Clarified that Web3 is a staged direction, not a promise about a token, launch, price, or return.
-- No application code or service behavior is represented as changed by this documentation entry.
+- Published a short project overview, technology notes, and open-source notes.
+- Documentation only; no application behavior changed.
 
-Future entries should state what changed in the public materials and avoid implying a software release unless that release is independently confirmed.
+## 2026-12-08 — Profile overview shortened
+
+- Kept the profile README to a brief description, official links, and a document index.
+- Removed the duplicated Korean section and unverified usage-flow and roadmap copy.
+- Documentation only; no application feature or release changed.
+
+Future entries will describe only changes supported by project evidence.
