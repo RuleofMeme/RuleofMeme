@@ -15,4 +15,9 @@ This file records changes to the public documentation. It is separate from appli
 - Limited the repository to reviewed Markdown documents and its ignore-rule file.
 - Documentation only; no application feature or release changed.
 
+## 2026-12-12 — Official website link added
+
+- Added romeme.io alongside the existing romeme.app link.
+- Documentation only; no application feature or release changed.
+
 Future entries will describe only changes supported by project evidence.
