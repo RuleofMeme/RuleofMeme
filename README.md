@@ -4,7 +4,8 @@ Rule of Meme is a game project. Visit the official website for current informati
 
 ## Official links
 
-- [Website](https://romeme.app/)
+- [romeme.io](https://romeme.io/)
+- [romeme.app](https://romeme.app/)
 - [X](https://x.com/RuleofMeme)
 - [Telegram](https://t.me/romeme_chat)
 
